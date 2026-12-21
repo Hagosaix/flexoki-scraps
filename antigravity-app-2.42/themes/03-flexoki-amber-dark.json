@@ -1,0 +1,46 @@
+{
+  // Flexoki Amber (Dark) - Circadian-friendly low-blue-light edition for late-night mental fatigue relief
+  "id": "flexoki-amber-dark",
+  "label": "Flexoki Amber",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1C1B1A",
+    "foreground": "#CECDC3",
+    "primary": "#DA702C",
+    "primaryForeground": "#100F0F",
+    "codeForeground": "#D0A215",
+    "sidebar": "#100F0F",
+    "card": "#282726",
+    "homeGlow": "#DA702C14",
+    "border": "#CECDC31A",
+    "cardBorder": "#CECDC324",
+    "link": "#DA702C",
+    "success": "#879A39",
+    "warning": "#D0A215",
+    "error": "#D14D41",
+    "sidebarStrong": "#100F0F",
+    "cardStrong": "#343331",
+    "borderStrong": "#CECDC338",
+    "cardBorderStrong": "#CECDC345"
+  },
+  "syntax": {
+    "comment": "#878580",
+    "punctuation": "#9F9D96",
+    "property": "#D0A215",
+    "deleted": "#D14D41",
+    "inserted": "#879A39",
+    "tag": "#D14D41",
+    "constant": "#CE5D97",
+    "number": "#CE5D97",
+    "string": "#879A39",
+    "attrName": "#DA702C",
+    "builtin": "#D0A215",
+    "operator": "#9F9D96",
+    "variable": "#CECDC3",
+    "attrValue": "#879A39",
+    "keyword": "#DA702C",
+    "function": "#D0A215",
+    "className": "#3AA99F",
+    "regex": "#CE5D97"
+  }
+}

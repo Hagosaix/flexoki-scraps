@@ -1,0 +1,8 @@
+{
+  "name": "flexoki",
+  "displayName": "Flexoki Eye-Care Themes",
+  "version": "1.0.0",
+  "description": "Warm, inky, low-fatigue UI themes based on Steph Ango's Flexoki palette. Includes Flexoki Soft (anti-halation reading contrast), Flexoki Amber (night low-blue-light), and Flexoki (classic) for both Dark and Light modes.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://stephango.com/flexoki"
+}

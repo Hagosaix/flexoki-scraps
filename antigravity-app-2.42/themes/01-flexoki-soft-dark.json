@@ -1,0 +1,47 @@
+{
+  // Flexoki Soft (Dark) - Anti-halation warm slate ink (#1C1B1A) + muted stone prose (#CECDC3)
+  // Body contrast: 10.77:1 on background, 9.33:1 on card (simulates natural paper reflection without OLED halation)
+  "id": "flexoki-soft-dark",
+  "label": "Flexoki Soft",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1C1B1A",
+    "foreground": "#CECDC3",
+    "primary": "#3AA99F",
+    "primaryForeground": "#100F0F",
+    "codeForeground": "#DA702C",
+    "sidebar": "#100F0F",
+    "card": "#282726",
+    "homeGlow": "#3AA99F14",
+    "border": "#CECDC31A",
+    "cardBorder": "#CECDC324",
+    "link": "#3AA99F",
+    "success": "#879A39",
+    "warning": "#D0A215",
+    "error": "#D14D41",
+    "sidebarStrong": "#100F0F",
+    "cardStrong": "#343331",
+    "borderStrong": "#CECDC338",
+    "cardBorderStrong": "#CECDC345"
+  },
+  "syntax": {
+    "comment": "#878580",
+    "punctuation": "#9F9D96",
+    "property": "#4385BE",
+    "deleted": "#D14D41",
+    "inserted": "#879A39",
+    "tag": "#D14D41",
+    "constant": "#8B7EC8",
+    "number": "#8B7EC8",
+    "string": "#3AA99F",
+    "attrName": "#DA702C",
+    "builtin": "#D0A215",
+    "operator": "#9F9D96",
+    "variable": "#CECDC3",
+    "attrValue": "#3AA99F",
+    "keyword": "#879A39",
+    "function": "#DA702C",
+    "className": "#D0A215",
+    "regex": "#CE5D97"
+  }
+}

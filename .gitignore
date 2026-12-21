@@ -1,0 +1,23 @@
+# Staging inbox (raw/unscrubbed drafts)
+_inbox/
+
+# OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor & IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local backups & private test overrides
+*.bak
+*.tmp
+*.local.*
+*.secret.*

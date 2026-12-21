@@ -1,0 +1,590 @@
+/* ==UserStyle==
+@name           Flexoki Dark for Google AI Studio (Unofficial)
+@namespace      https://github.com/Hagosaix/flexoki-scraps
+@version        0.1.0
+@description    Personal Flexoki Dark theme override for Google AI Studio (aistudio.google.com)
+@author         Eiscy (Hagosaix)
+@license        MIT
+@homepageURL    https://github.com/Hagosaix/flexoki-scraps
+@updateURL      https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/google-ai-studio/google-ai-studio-dark.user.css
+==/UserStyle== */
+
+@-moz-document domain("aistudio.google.com") {
+/* ==========================================================================
+   Flexoki Dark for Google AI Studio (v3 / v4 / Material 3)
+   Palette by Steph Ango (stephango.com/flexoki) — Aligned with Antigravity
+   ========================================================================== */
+
+:root:root:root,
+html:root body,
+html:root body[class],
+html:root app-root,
+html:root ms-app {
+  color-scheme: dark !important;
+
+  /* --- 1. Flexoki 官方暗色基础色板 (默认 Classic Dark) --- */
+  --fx-ink-black: #100F0F; /* black: 实心高亮按钮反白深墨字 / 纯黑底 */
+  --fx-bg: #100F0F;        /* black: 主工作区画布 */
+  --fx-bg-sidebar: #1C1B1A;/* base-950: 侧边栏 (Soft/Amber 变种下沉为 #100F0F) */
+  --fx-bg-2: #1C1B1A;      /* base-950: 浮层面板 / 底部输入框 / 代码块底色 */
+  --fx-ui: #282726;        /* base-900: 常规按钮容器 / 细分割线 */
+  --fx-ui-2: #343331;      /* base-850: 悬停态 (hover) / 常规边框 */
+  --fx-ui-3: #403E3C;      /* base-800: 激活态 (active) / 强边框 */
+  --fx-tx-3: #575653;      /* base-700: 聚焦外框 / 弱化辅助线 */
+  --fx-muted: #6F6E69;     /* base-600: 占位符 / 禁用文字 */
+  --fx-tx-2: #878580;      /* base-500: 次级文本 / 参数说明 */
+  --fx-tx: #CECDC3;        /* base-200: 主正文暖灰墨白 */
+
+  /* 基于 Flexoki 暖灰墨白 (#CECDC3) 的透明叠加层，跨暗底保持温润质感 */
+  --fx-alpha-subtle: rgba(206, 205, 195, 0.04);
+  --fx-alpha-hover: rgba(206, 205, 195, 0.065);
+  --fx-alpha-border: rgba(206, 205, 195, 0.10);
+  --fx-alpha-active: rgba(206, 205, 195, 0.13);
+
+  /* --- 2. Flexoki 400 阶暗色墨水色 (暗色语义与语法高亮) --- */
+  --fx-re: #D14D41;
+  --fx-or: #DA702C;
+  --fx-ye: #D0A215;
+  --fx-gr: #879A39;
+  --fx-cy: #3AA99F;
+  --fx-bl: #4385BE;
+  --fx-pu: #8B7EC8;
+  --fx-ma: #CE5D97;
+
+  /* 扩展暗色墨水晕染容器色 */
+  --fx-re-950: #261312;  --fx-re-900: #3E1715;  --fx-re-200: #F89A8A;
+  --fx-or-950: #27180E;  --fx-or-900: #40200D;  --fx-or-300: #E87D3E;  --fx-or-200: #F9AE77;
+  --fx-ye-950: #241E08;  --fx-ye-900: #3A2D04;  --fx-ye-200: #ECCB60;
+  --fx-gr-950: #1A1E0C;  --fx-gr-900: #252D09;  --fx-gr-200: #BEC97E;
+  --fx-cy-950: #101F1D;  --fx-cy-900: #122F2C;  --fx-cy-800: #164F4A;  --fx-cy-300: #5ABDAC;  --fx-cy-200: #87D3C3;
+  --fx-bl-950: #101A24;  --fx-bl-900: #12253B;  --fx-bl-800: #163B66;  --fx-bl-300: #66A0C8;  --fx-bl-200: #92BFDB;
+  --fx-pu-950: #1A1623;  --fx-pu-900: #261C39;  --fx-pu-200: #C4B9E0;
+  --fx-ma-900: #39172B;  --fx-ma-200: #F4A4C2;
+
+  /* --- 3. 主题变种与代码高亮开关 (对齐 Antigravity 原版 + Soft / Amber 变种) --- */
+  /* [预设 A：默认 · Flexoki Classic Dark] 官方纯墨底 (#100F0F, OLED 友好) + 钢笔蓝 + AGY 原版代码高亮 */
+  --fx-accent: var(--fx-bl);
+  --fx-accent-hover: var(--fx-bl-300);
+  --fx-accent-active: var(--fx-bl-200);
+  --fx-accent-bg: var(--fx-bl-900);
+  --fx-accent-bg-hover: var(--fx-bl-800);
+  --fx-accent-bg-soft: var(--fx-bl-950);
+  --fx-accent-tx: var(--fx-bl-200);
+  --fx-syn-comment: #878580;
+  --fx-syn-punct: #9F9D96;
+  --fx-syn-keyword: #879A39;
+  --fx-syn-inserted: #879A39;
+  --fx-syn-string: #3AA99F;
+  --fx-syn-func: #DA702C;
+  --fx-syn-attr: #DA702C;
+  --fx-syn-prop: #4385BE;
+  --fx-syn-builtin: #D0A215;
+  --fx-syn-class: #D0A215;
+  --fx-syn-const: #8B7EC8;
+  --fx-syn-tag: #D14D41;
+  --fx-syn-var: #CECDC3;
+  --fx-syn-regex: #CE5D97;
+
+  /* [预设 B：Flexoki Soft Dark] 抗光晕暖炭砚底 (#1C1B1A) + 下沉深侧栏 (#100F0F) + 松石青 + AGY Soft 代码高亮 */
+  /*
+  --fx-bg: #1C1B1A;
+  --fx-bg-sidebar: #100F0F;
+  --fx-bg-2: #282726;
+  --fx-ui: #343331;
+  --fx-ui-2: #403E3C;
+  --fx-ui-3: #575653;
+  --fx-accent: var(--fx-cy);
+  --fx-accent-hover: var(--fx-cy-300);
+  --fx-accent-active: var(--fx-cy-200);
+  --fx-accent-bg: var(--fx-cy-900);
+  --fx-accent-bg-hover: var(--fx-cy-800);
+  --fx-accent-bg-soft: var(--fx-cy-950);
+  --fx-accent-tx: var(--fx-cy-200);
+  --fx-syn-comment: #878580;
+  --fx-syn-punct: #9F9D96;
+  --fx-syn-keyword: #879A39;
+  --fx-syn-inserted: #879A39;
+  --fx-syn-string: #3AA99F;
+  --fx-syn-func: #DA702C;
+  --fx-syn-attr: #DA702C;
+  --fx-syn-prop: #4385BE;
+  --fx-syn-builtin: #D0A215;
+  --fx-syn-class: #D0A215;
+  --fx-syn-const: #8B7EC8;
+  --fx-syn-tag: #D14D41;
+  --fx-syn-var: #CECDC3;
+  --fx-syn-regex: #CE5D97;
+  */
+
+  /* [预设 C：Flexoki Amber Dark] 深夜低蓝光暖炭底 (#1C1B1A) + 赤陶琥珀橙 + AGY Amber 去蓝光代码高亮 */
+  /*
+  --fx-bg: #1C1B1A;
+  --fx-bg-sidebar: #100F0F;
+  --fx-bg-2: #282726;
+  --fx-ui: #343331;
+  --fx-ui-2: #403E3C;
+  --fx-ui-3: #575653;
+  --fx-accent: var(--fx-or);
+  --fx-accent-hover: var(--fx-or-300);
+  --fx-accent-active: var(--fx-or-200);
+  --fx-accent-bg: var(--fx-or-900);
+  --fx-accent-bg-hover: #56250A;
+  --fx-accent-bg-soft: var(--fx-or-950);
+  --fx-accent-tx: var(--fx-or-200);
+  --fx-syn-comment: #878580;
+  --fx-syn-punct: #9F9D96;
+  --fx-syn-keyword: #DA702C;
+  --fx-syn-inserted: #879A39;
+  --fx-syn-string: #879A39;
+  --fx-syn-func: #D0A215;
+  --fx-syn-attr: #DA702C;
+  --fx-syn-prop: #D0A215;
+  --fx-syn-builtin: #D0A215;
+  --fx-syn-class: #3AA99F;
+  --fx-syn-const: #CE5D97;
+  --fx-syn-tag: #D14D41;
+  --fx-syn-var: #CECDC3;
+  --fx-syn-regex: #CE5D97;
+  */
+
+  /* ========================================================================
+     4. AI Studio v4 核心工作区、导航与 Composer (--v4-*)
+     ======================================================================== */
+  --v4-bg-stage: var(--fx-bg);
+  --v4-bg-sidebar: var(--fx-bg-sidebar);
+  --v4-bg-elevated: var(--fx-bg-2);
+  --v4-bg-control: var(--fx-ui);
+  --v4-bg-subtle: var(--fx-bg-2);
+  --v4-bg-subtle-strong: var(--fx-ui);
+  --v4-bg-hover: var(--fx-alpha-hover);
+  --v4-bg-active: var(--fx-alpha-active);
+
+  --v4-border-subtle: var(--fx-ui);
+  --v4-border-card: var(--fx-ui-2);
+  --v4-border-strong: var(--fx-ui-3);
+  --v4-border-active: var(--fx-tx-3);
+
+  --v4-nav-surface-container: var(--fx-bg-sidebar);
+  --v4-nav-surface-high: var(--fx-ui);
+  --v4-nav-surface-highest: var(--fx-ui-2);
+  --v4-nav-control-bg: transparent;
+  --v4-nav-control-border: transparent;
+
+  --v4-text-primary: var(--fx-tx);
+  --v4-text-secondary: var(--fx-tx-2);
+  --v4-text-disabled: var(--fx-muted);
+  --v4-text-link: var(--fx-accent);
+  --v4-inline-code-bg: var(--fx-bg-2);
+
+  /* v4 底部 Prompt Composer 输入区 */
+  --v4-composer-bg-primary: var(--fx-bg-2);
+  --v4-composer-bg-primary-hover: var(--fx-alpha-hover);
+  --v4-composer-bg-secondary: var(--fx-alpha-subtle);
+  --v4-composer-bg-secondary-hover: rgba(206, 205, 195, 0.09);
+  --v4-composer-bg-secondary-active: var(--fx-alpha-active);
+  --v4-composer-bg-tertiary: var(--fx-ui);
+  --v4-composer-bg-tertiary-hover: var(--fx-ui-2);
+  --v4-composer-bg-tertiary-half: rgba(206, 205, 195, 0.07);
+
+  --v4-composer-panel-add-bg: var(--fx-ui);
+  --v4-composer-tile-bg: var(--fx-ui);
+  --v4-composer-tile-bg-hover: var(--fx-ui-2);
+  --v4-composer-tile-dismiss-scrim-bg: rgba(16, 15, 15, 0.82);
+  --v4-composer-tile-error-bg: rgba(209, 77, 65, 0.16);
+  --v4-composer-tile-error-bg-hover: rgba(209, 77, 65, 0.24);
+  --v4-composer-on-image-pill-bg: rgba(16, 15, 15, 0.72);
+
+  --v4-composer-border-default: var(--fx-ui-2);
+  --v4-composer-popover-border: var(--fx-ui-2);
+  --v4-composer-border-checkbox: var(--fx-ui-3);
+  --v4-composer-inset-border-top: linear-gradient(180deg, rgba(206, 205, 195, 0.07), rgba(206, 205, 195, 0.03) 38%, rgba(206, 205, 195, 0.008) 64%, transparent 88%);
+  --v4-composer-inset-border-top-hover: linear-gradient(180deg, rgba(206, 205, 195, 0.11), rgba(206, 205, 195, 0.05) 40%, rgba(206, 205, 195, 0.014) 66%, transparent 90%);
+
+  --v4-composer-send-bg: var(--fx-accent);
+  --v4-composer-send-bg-hover: var(--fx-accent-hover);
+  --v4-composer-send-bg-active: var(--fx-accent-active);
+  --v4-composer-send-disabled-bg: var(--fx-ui);
+
+  --v4-composer-text-primary: var(--fx-tx);
+  --v4-composer-text-secondary: var(--fx-tx-2);
+  --v4-composer-text-tertiary: var(--fx-muted);
+  --v4-composer-tile-text-secondary: var(--fx-tx-2);
+  --v4-composer-page-quote-surface-body: var(--fx-pu);
+  --v4-composer-page-quote-surface-flap: var(--fx-pu-900);
+
+  /* ========================================================================
+     5. AI Studio v3 面板、对话气泡与状态色 (--color-v3-*)
+     ======================================================================== */
+  --color-v3-surface: var(--fx-bg);
+  --color-v3-surface-container: var(--fx-bg);
+  --color-v3-surface-container-high: var(--fx-bg-2);
+  --color-v3-surface-container-highest: var(--fx-ui);
+  --color-v3-surface-left-nav: var(--fx-bg-sidebar);
+  --color-v3-surface-left-nav-border: var(--fx-ui);
+
+  --color-v3-dialog-surface: var(--fx-bg-2);
+  --color-v3-dialog-border: var(--fx-ui-2);
+  --color-v3-overlay-background: rgba(0, 0, 0, 0.58);
+  --color-v3-hover: var(--fx-alpha-hover);
+
+  --color-v3-button-container: var(--fx-bg-2);
+  --color-v3-button-container-high: var(--fx-ui);
+  --color-v3-button-container-highest: var(--fx-ui-2);
+  --color-v3-button-container-accent: var(--fx-accent-bg);
+  --color-v3-button-container-accent-hover: var(--fx-accent-bg-hover);
+
+  --color-v3-text: var(--fx-tx);
+  --color-v3-text-var: var(--fx-tx-2);
+  --color-v3-text-disable: var(--fx-muted);
+  --color-v3-text-link: var(--fx-accent);
+  --color-v3-text-on-button: var(--fx-tx);
+  --color-v3-text-on-button-reverse: var(--fx-ink-black);
+
+  --color-v3-outline-var: var(--fx-ui);
+  --color-v3-outline: var(--fx-ui-2);
+  --color-v3-outline-active: var(--fx-tx-3);
+  --color-v3-outline-accent: var(--fx-accent);
+  --color-v3-chat-separator: var(--fx-ui);
+
+  --color-v3-shadow-card-ambient: rgba(0, 0, 0, 0.25);
+  --color-v3-shadow-card-direct: rgba(0, 0, 0, 0.40);
+  --color-v3-shadow-card-hover-ambient: rgba(0, 0, 0, 0.32);
+  --color-v3-shadow-card-hover-direct: rgba(0, 0, 0, 0.50);
+
+  /* 对话与多轮编排气泡 */
+  --color-v3-orchestrator-bubble: var(--fx-bg-2);
+  --color-v3-orchestrator-bubble-self: var(--fx-accent-bg);
+  --color-v3-orchestrator-bubble-self-text: var(--fx-accent-tx);
+  --color-v3-orchestrator-status-error: var(--fx-re);
+  --color-v3-orchestrator-status-error-border: rgba(209, 77, 65, 0.45);
+  --color-v3-orchestrator-status-error-container: var(--fx-re-950);
+  --color-v3-orchestrator-status-pending: var(--fx-or);
+  --color-v3-orchestrator-status-success: var(--fx-gr);
+  --color-v3-orchestrator-text-warning: var(--fx-ye);
+
+  /* v3 模式与强调色阶 */
+  --color-v3-accent-1: var(--fx-ye);  --color-v3-accent-light-1: var(--fx-ye-950);
+  --color-v3-accent-2: var(--fx-pu);  --color-v3-accent-light-2: var(--fx-pu-950);
+  --color-v3-accent-3: var(--fx-re);  --color-v3-accent-light-3: var(--fx-re-950);
+  --color-v3-accent-4: var(--fx-gr);
+  --color-v3-accent-5: var(--fx-cy);
+  --color-v3-accent-6: var(--fx-or);
+  --color-v3-accent-7: var(--fx-bl);  --color-v3-accent-light-7: var(--fx-bl-950);
+
+  --color-v3-mode-amber: var(--fx-ye);
+  --color-v3-mode-blue: var(--fx-bl);
+  --color-v3-mode-green: var(--fx-gr);
+  --color-v3-mode-purple: var(--fx-pu);
+  --color-v3-mode-red: var(--fx-re);
+
+  --color-v3-error: var(--fx-re);
+  --color-v3-analytics-error: var(--fx-re);
+  --color-v3-error-container: var(--fx-re-950);
+  --color-v3-error-text: var(--fx-re-200);
+  --color-v3-warning-container: var(--fx-or-950);
+  --color-v3-warning-text: var(--fx-or-200);
+
+  /* ========================================================================
+     6. 全局组件、Markdown 告警块、Search Grounding 与文档区
+     ======================================================================== */
+  --color-logo-lockup: var(--fx-tx);
+  --color-error: var(--fx-re);
+  --color-nav-item-hover: var(--fx-alpha-hover);
+  --color-nav-item-active: var(--fx-alpha-active);
+  --color-overlay-background: rgba(0, 0, 0, 0.60);
+
+  --color-loading-background: var(--fx-bg-2);
+  --color-loading-background-contrast: var(--fx-ui);
+  --color-skeleton-shimmer: rgba(206, 205, 195, 0.05);
+  --color-skeleton-shimmer-highlight: rgba(206, 205, 195, 0.11);
+
+  --color-banner-background: var(--fx-bl-900);
+  --color-banner-button-highlight: var(--fx-bl);
+  --color-banner-content: var(--fx-tx);
+  --color-banner-link: var(--fx-bl-200);
+
+  --color-bidi-icons: linear-gradient(89.99deg, var(--fx-accent), var(--fx-cy) 82.24%, var(--fx-bl-300) 102.42%);
+  --color-gemini-product-gradient: linear-gradient(50deg, var(--fx-accent) 33.06%, var(--fx-bl-300) 48.67%, var(--fx-cy) 65.69%);
+
+  --color-ms-opaque-purple: var(--fx-pu);
+  --color-ms-opaque-purple-background: rgba(139, 126, 200, 0.16);
+  --color-ms-opaque-yellow: var(--fx-ye);
+  --color-ms-opaque-yellow-background: rgba(208, 162, 21, 0.16);
+
+  --color-recorder-active: var(--fx-re);
+  --color-recorder-active-icon: var(--fx-ink-black);
+  --color-recorder-inactive: var(--fx-re-200);
+
+  --conic-blue-color: rgba(67, 133, 190, 0.50);
+  --conic-green-color: rgba(135, 154, 57, 0.50);
+  --conic-red-color: rgba(209, 77, 65, 0.50);
+  --conic-yellow-color: rgba(208, 162, 21, 0.50);
+
+  /* Markdown 引用块与五类 GFM Alerts */
+  --color-markdown-blockquote-bg: var(--fx-bg-2);
+  --color-markdown-alert-note: var(--fx-bl);
+  --color-markdown-alert-note-bg: var(--fx-bl-950);
+  --color-markdown-alert-tip: var(--fx-gr);
+  --color-markdown-alert-tip-bg: var(--fx-gr-950);
+  --color-markdown-alert-important: var(--fx-pu);
+  --color-markdown-alert-important-bg: var(--fx-pu-950);
+  --color-markdown-alert-warning: var(--fx-ye);
+  --color-markdown-alert-warning-bg: var(--fx-ye-950);
+  --color-markdown-alert-caution: var(--fx-re);
+  --color-markdown-alert-caution-bg: var(--fx-re-950);
+
+  /* Google Search Grounding 胶囊 */
+  --color-search-entry-point-container-background-color: var(--fx-bg-2);
+  --color-search-entry-point-container-border-color: var(--fx-ui-2);
+  --color-search-entry-point-background-color: var(--fx-bg);
+  --color-search-entry-point-border-color: var(--fx-ui-2);
+  --color-search-entry-point-color: var(--fx-tx);
+  --color-search-entry-point-chip-background-color: var(--fx-bg-2);
+  --color-search-entry-point-chip-hover-background-color: var(--fx-ui);
+  --color-search-entry-point-chip-border-color: var(--fx-ui-3);
+  --color-search-entry-point-chip-color: var(--fx-tx-2);
+
+  /* 内嵌文档与表格 (--docs-*) */
+  --docs-card-bg: var(--fx-bg-2);
+  --docs-card-border: var(--fx-ui-2);
+  --docs-card-hover-bg: var(--fx-ui);
+  --docs-card-hover-border: var(--fx-ui-3);
+  --docs-media-outline: var(--fx-ui-2);
+  --docs-table-header-border: var(--fx-ui-2);
+  --docs-table-row-border: var(--fx-ui);
+  --docs-table-row-hover-bg: var(--fx-bg-2);
+  --docs-table-zebra-bg: rgba(206, 205, 195, 0.03);
+  --docs-text-primary: var(--fx-tx);
+  --docs-text-secondary: var(--fx-tx-2);
+  --docs-caption-color: var(--fx-tx-2);
+
+  /* ========================================================================
+     7. Angular Material (M2 / M3) 与 XAP 顶栏组件 (--mat-* & --xap-*)
+     ======================================================================== */
+  --xap-color-primary: var(--fx-accent);
+  --xap-color-on-primary: var(--fx-ink-black);
+  --xap-color-surface: var(--fx-bg);
+  --xap-color-on-surface: var(--fx-tx);
+
+  --mat-app-background-color: var(--fx-bg);
+  --mat-app-text-color: var(--fx-tx);
+  --mat-divider-color: var(--fx-ui);
+  --mat-ripple-color: rgba(206, 205, 195, 0.08);
+  --mat-sort-arrow-color: var(--fx-tx-2);
+  --mat-table-row-item-outline-color: var(--fx-ui);
+
+  --mat-sys-surface: var(--fx-bg);
+  --mat-sys-surface-bright: var(--fx-ui);
+  --mat-sys-surface-container-lowest: var(--fx-ink-black);
+  --mat-sys-surface-container-low: var(--fx-bg-2);
+  --mat-sys-surface-container: var(--fx-bg-2);
+  --mat-sys-surface-container-high: var(--fx-ui);
+  --mat-sys-surface-container-highest: var(--fx-ui-2);
+  --mat-sys-surface-dim: var(--fx-bg);
+  --mat-sys-surface-variant: var(--fx-ui);
+  --mat-sys-surface-tint: var(--fx-accent);
+  --mat-sys-on-surface: var(--fx-tx);
+  --mat-sys-on-surface-variant: var(--fx-tx-2);
+  --mat-sys-outline: var(--fx-tx-3);
+  --mat-sys-outline-variant: var(--fx-ui-2);
+  --mat-sys-inverse-surface: #E6E4D9;
+  --mat-sys-inverse-on-surface: #100F0F;
+  --mat-sys-link: var(--fx-accent);
+  --mat-sys-link-hover: var(--fx-accent-hover);
+  --mat-sys-link-visited: var(--fx-pu);
+  --mat-sys-pink: var(--fx-ma);
+  --mat-sys-on-pink: var(--fx-ink-black);
+  --mat-sys-pink-container: var(--fx-ma-900);
+  --mat-sys-on-pink-container: var(--fx-ma-200);
+
+  /* 弹窗、下拉菜单与自动补全 */
+  --mat-dialog-container-color: var(--fx-bg-2);
+  --mat-menu-container-color: var(--fx-bg-2);
+  --mat-menu-item-label-text-color: var(--fx-tx);
+  --mat-select-panel-background-color: var(--fx-bg-2);
+  --mat-autocomplete-background-color: var(--fx-bg-2);
+  --mat-optgroup-label-text-color: var(--fx-tx-2);
+  --mat-option-label-text-color: var(--fx-tx);
+  --mat-option-hover-state-layer-color: var(--fx-alpha-hover);
+  --mat-option-focus-state-layer-color: var(--fx-alpha-active);
+  --mat-option-selected-state-label-text-color: var(--fx-accent-tx);
+  --mat-option-selected-state-layer-color: var(--fx-accent-bg);
+  --mat-tooltip-container-color: var(--fx-ui-2);
+  --mat-tooltip-supporting-text-color: var(--fx-tx);
+
+  /* 表单输入框 (右侧 Run Settings 参数框等) */
+  --mat-form-field-filled-container-color: var(--fx-bg-2);
+  --mat-form-field-filled-input-text-color: var(--fx-tx);
+  --mat-form-field-filled-input-text-placeholder-color: var(--fx-muted);
+  --mat-form-field-filled-label-text-color: var(--fx-tx-2);
+  --mat-form-field-filled-hover-label-text-color: var(--fx-tx-2);
+  --mat-form-field-filled-active-indicator-color: var(--fx-ui-3);
+  --mat-form-field-filled-hover-active-indicator-color: var(--fx-tx-2);
+  --mat-form-field-filled-focus-active-indicator-color: var(--fx-accent);
+  --mat-form-field-filled-focus-label-text-color: var(--fx-accent);
+  --mat-form-field-filled-caret-color: var(--fx-accent);
+
+  --mat-form-field-outlined-input-text-color: var(--fx-tx);
+  --mat-form-field-outlined-input-text-placeholder-color: var(--fx-muted);
+  --mat-form-field-outlined-label-text-color: var(--fx-tx-2);
+  --mat-form-field-outlined-hover-label-text-color: var(--fx-tx);
+  --mat-form-field-outlined-outline-color: var(--fx-ui-2);
+  --mat-form-field-outlined-hover-outline-color: var(--fx-ui-3);
+  --mat-form-field-outlined-focus-outline-color: var(--fx-accent);
+  --mat-form-field-outlined-focus-label-text-color: var(--fx-accent);
+  --mat-form-field-outlined-disabled-outline-color: var(--fx-ui);
+  --mat-form-field-outlined-caret-color: var(--fx-accent);
+
+  --mat-form-field-enabled-select-arrow-color: var(--fx-tx-2);
+  --mat-form-field-focus-select-arrow-color: var(--fx-accent);
+  --mat-form-field-state-layer-color: var(--fx-tx);
+  --mat-form-field-error-text-color: var(--fx-re);
+  --mat-form-field-filled-error-active-indicator-color: var(--fx-re);
+  --mat-form-field-filled-error-caret-color: var(--fx-re);
+  --mat-form-field-filled-error-focus-active-indicator-color: var(--fx-re);
+  --mat-form-field-filled-error-focus-label-text-color: var(--fx-re);
+  --mat-form-field-filled-error-hover-active-indicator-color: var(--fx-re);
+  --mat-form-field-filled-error-hover-label-text-color: var(--fx-re);
+  --mat-form-field-filled-error-label-text-color: var(--fx-re);
+  --mat-form-field-outlined-error-caret-color: var(--fx-re);
+  --mat-form-field-outlined-error-focus-label-text-color: var(--fx-re);
+  --mat-form-field-outlined-error-focus-outline-color: var(--fx-re);
+  --mat-form-field-outlined-error-hover-label-text-color: var(--fx-re);
+  --mat-form-field-outlined-error-hover-outline-color: var(--fx-re);
+  --mat-form-field-outlined-error-label-text-color: var(--fx-re);
+  --mat-form-field-outlined-error-outline-color: var(--fx-re);
+
+  /* 开关 / 复选框 / 单选 / 胶囊 / 进度条 */
+  --mat-chip-outline-color: var(--fx-ui-3);
+  --mat-chip-disabled-outline-color: var(--fx-ui);
+
+  --mat-checkbox-selected-icon-color: var(--fx-accent);
+  --mat-checkbox-selected-hover-icon-color: var(--fx-accent-hover);
+  --mat-checkbox-selected-focus-icon-color: var(--fx-accent);
+  --mat-checkbox-unselected-icon-color: var(--fx-ui-3);
+  --mat-checkbox-unselected-hover-icon-color: var(--fx-tx-2);
+  --mat-checkbox-unselected-focus-icon-color: var(--fx-tx-2);
+  --mat-checkbox-disabled-unselected-icon-color: var(--fx-ui);
+
+  --mat-pseudo-checkbox-full-selected-icon-color: var(--fx-accent);
+  --mat-pseudo-checkbox-full-selected-checkmark-color: var(--fx-ink-black);
+  --mat-pseudo-checkbox-full-disabled-selected-checkmark-color: var(--fx-ink-black);
+  --mat-pseudo-checkbox-full-unselected-icon-color: var(--fx-tx-2);
+  --mat-pseudo-checkbox-minimal-selected-checkmark-color: var(--fx-accent);
+
+  --mat-radio-selected-icon-color: var(--fx-accent);
+  --mat-radio-selected-hover-icon-color: var(--fx-accent-hover);
+  --mat-radio-selected-focus-icon-color: var(--fx-accent);
+  --mat-radio-unselected-icon-color: var(--fx-ui-3);
+  --mat-radio-disabled-selected-icon-color: var(--fx-ui);
+  --mat-radio-disabled-unselected-icon-color: var(--fx-ui);
+
+  --mat-slide-toggle-label-text-color: var(--fx-tx);
+  --mat-slide-toggle-track-outline-color: var(--fx-ui-3);
+  --mat-slide-toggle-unselected-track-color: var(--fx-ui);
+  --mat-slide-toggle-unselected-hover-track-color: var(--fx-ui-2);
+  --mat-slide-toggle-unselected-focus-track-color: var(--fx-ui-2);
+  --mat-slide-toggle-unselected-handle-color: var(--fx-tx-2);
+  --mat-slide-toggle-unselected-hover-handle-color: var(--fx-tx);
+  --mat-slide-toggle-unselected-focus-handle-color: var(--fx-tx);
+  --mat-slide-toggle-selected-track-color: var(--fx-accent);
+  --mat-slide-toggle-selected-hover-track-color: var(--fx-accent-hover);
+  --mat-slide-toggle-selected-focus-track-color: var(--fx-accent);
+  --mat-slide-toggle-selected-handle-color: var(--fx-ink-black);
+  --mat-slide-toggle-selected-hover-handle-color: var(--fx-ink-black);
+  --mat-slide-toggle-selected-focus-handle-color: var(--fx-ink-black);
+
+  --mat-progress-bar-active-indicator-color: var(--fx-accent);
+  --mat-progress-bar-track-color: var(--fx-ui);
+  --mat-progress-spinner-active-indicator-color: var(--fx-accent);
+}
+
+/* ==========================================================================
+   8. 细节润色：选区、滚动条、代码块与 Highlight.js 语法高亮 (对齐 Antigravity)
+   ========================================================================== */
+::selection {
+  background-color: var(--fx-accent-bg);
+  color: var(--fx-tx);
+}
+
+* {
+  scrollbar-color: var(--fx-ui-3) transparent;
+}
+
+/* 行内代码与独立代码块暖炭底色 */
+:not(pre) > code {
+  background-color: var(--fx-bg-2);
+  color: var(--fx-tx);
+  border: 1px solid var(--fx-ui-2);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+
+pre,
+pre code,
+.hljs {
+  background-color: var(--fx-bg-2) !important;
+  color: var(--fx-tx) !important;
+}
+
+/* Highlight.js / 通用代码语法高亮映射 (完全对齐 Antigravity 原版 + Soft / Amber 变种) */
+.hljs-comment,
+.hljs-quote {
+  color: var(--fx-syn-comment) !important;
+}
+.hljs-punctuation,
+.hljs-operator {
+  color: var(--fx-syn-punct) !important;
+}
+.hljs-keyword,
+.hljs-selector-tag {
+  color: var(--fx-syn-keyword) !important;
+}
+.hljs-addition {
+  color: var(--fx-syn-inserted) !important;
+}
+.hljs-string,
+.hljs-doctag {
+  color: var(--fx-syn-string) !important;
+}
+.hljs-title,
+.hljs-title.function_,
+.hljs-function,
+.hljs-section {
+  color: var(--fx-syn-func) !important;
+}
+.hljs-attr {
+  color: var(--fx-syn-attr) !important;
+}
+.hljs-property,
+.hljs-meta {
+  color: var(--fx-syn-prop) !important;
+}
+.hljs-built_in,
+.hljs-type {
+  color: var(--fx-syn-builtin) !important;
+}
+.hljs-title.class_,
+.hljs-class .hljs-title {
+  color: var(--fx-syn-class) !important;
+}
+.hljs-number,
+.hljs-literal,
+.hljs-symbol,
+.hljs-bullet {
+  color: var(--fx-syn-const) !important;
+}
+.hljs-tag,
+.hljs-name,
+.hljs-deletion {
+  color: var(--fx-syn-tag) !important;
+}
+.hljs-variable,
+.hljs-template-variable,
+.hljs-params {
+  color: var(--fx-syn-var) !important;
+}
+.hljs-regexp {
+  color: var(--fx-syn-regex) !important;
+}
+}

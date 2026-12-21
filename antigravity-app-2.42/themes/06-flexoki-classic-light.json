@@ -1,0 +1,46 @@
+{
+  // Flexoki (Classic Light) - Official Steph Ango Paper (#FFFCF0) & Black (#100F0F) specification
+  "id": "flexoki-light",
+  "label": "Flexoki",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFFCF0",
+    "foreground": "#100F0F",
+    "primary": "#205EA6",
+    "primaryForeground": "#FFFCF0",
+    "codeForeground": "#24837B",
+    "sidebar": "#F2F0E5",
+    "card": "#F2F0E5",
+    "homeGlow": "#205EA612",
+    "border": "#100F0F17",
+    "cardBorder": "#100F0F20",
+    "link": "#205EA6",
+    "success": "#66800B",
+    "warning": "#8E6B01",
+    "error": "#AF3029",
+    "sidebarStrong": "#E6E4D9",
+    "cardStrong": "#E6E4D9",
+    "borderStrong": "#100F0F33",
+    "cardBorderStrong": "#100F0F40"
+  },
+  "syntax": {
+    "comment": "#6F6E69",
+    "punctuation": "#575653",
+    "property": "#205EA6",
+    "deleted": "#AF3029",
+    "inserted": "#66800B",
+    "tag": "#AF3029",
+    "constant": "#5E409D",
+    "number": "#5E409D",
+    "string": "#24837B",
+    "attrName": "#BC5215",
+    "builtin": "#8E6B01",
+    "operator": "#575653",
+    "variable": "#100F0F",
+    "attrValue": "#24837B",
+    "keyword": "#66800B",
+    "function": "#BC5215",
+    "className": "#8E6B01",
+    "regex": "#A02F6F"
+  }
+}

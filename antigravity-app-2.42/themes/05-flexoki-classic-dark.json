@@ -1,0 +1,46 @@
+{
+  // Flexoki (Classic Dark) - Official Steph Ango Black (#100F0F) & Base-200 (#CECDC3) specification
+  "id": "flexoki-dark",
+  "label": "Flexoki",
+  "mode": "dark",
+  "seeds": {
+    "background": "#100F0F",
+    "foreground": "#CECDC3",
+    "primary": "#4385BE",
+    "primaryForeground": "#100F0F",
+    "codeForeground": "#3AA99F",
+    "sidebar": "#1C1B1A",
+    "card": "#1C1B1A",
+    "homeGlow": "#4385BE14",
+    "border": "#CECDC31A",
+    "cardBorder": "#CECDC322",
+    "link": "#4385BE",
+    "success": "#879A39",
+    "warning": "#D0A215",
+    "error": "#D14D41",
+    "sidebarStrong": "#282726",
+    "cardStrong": "#282726",
+    "borderStrong": "#CECDC338",
+    "cardBorderStrong": "#CECDC342"
+  },
+  "syntax": {
+    "comment": "#878580",
+    "punctuation": "#9F9D96",
+    "property": "#4385BE",
+    "deleted": "#D14D41",
+    "inserted": "#879A39",
+    "tag": "#D14D41",
+    "constant": "#8B7EC8",
+    "number": "#8B7EC8",
+    "string": "#3AA99F",
+    "attrName": "#DA702C",
+    "builtin": "#D0A215",
+    "operator": "#9F9D96",
+    "variable": "#CECDC3",
+    "attrValue": "#3AA99F",
+    "keyword": "#879A39",
+    "function": "#DA702C",
+    "className": "#D0A215",
+    "regex": "#CE5D97"
+  }
+}

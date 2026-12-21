@@ -1,0 +1,46 @@
+{
+  // Flexoki Amber (Light) - Warm candlelight parchment with terracotta & olive accents (minimal blue wavelengths)
+  "id": "flexoki-amber-light",
+  "label": "Flexoki Amber",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F0E5",
+    "foreground": "#282726",
+    "primary": "#9D4310",
+    "primaryForeground": "#FFFCF0",
+    "codeForeground": "#AF3029",
+    "sidebar": "#E6E4D9",
+    "card": "#E6E4D9",
+    "homeGlow": "#9D431012",
+    "border": "#2827261A",
+    "cardBorder": "#28272622",
+    "link": "#9D4310",
+    "success": "#536907",
+    "warning": "#8E6B01",
+    "error": "#AF3029",
+    "sidebarStrong": "#DAD8CE",
+    "cardStrong": "#DAD8CE",
+    "borderStrong": "#28272636",
+    "cardBorderStrong": "#28272642"
+  },
+  "syntax": {
+    "comment": "#6F6E69",
+    "punctuation": "#575653",
+    "property": "#8E6B01",
+    "deleted": "#AF3029",
+    "inserted": "#536907",
+    "tag": "#AF3029",
+    "constant": "#A02F6F",
+    "number": "#A02F6F",
+    "string": "#536907",
+    "attrName": "#9D4310",
+    "builtin": "#8E6B01",
+    "operator": "#575653",
+    "variable": "#282726",
+    "attrValue": "#536907",
+    "keyword": "#9D4310",
+    "function": "#8E6B01",
+    "className": "#1C6C66",
+    "regex": "#A02F6F"
+  }
+}

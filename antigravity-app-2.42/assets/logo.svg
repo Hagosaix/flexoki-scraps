@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- 10% transparent margin preserved (14..114 bounding box) -->
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="14" y="14" width="100" height="100" rx="22" ry="22" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <!-- Warm Paper Half -->
+    <rect x="14" y="14" width="100" height="100" fill="#F2F0E5" />
+    <!-- Warm Ink Half (diagonal split) -->
+    <polygon points="14,114 114,14 114,114" fill="#1C1B1A" />
+    <!-- Subtle inner ink droplets / accents -->
+    <circle cx="44" cy="44" r="13" fill="#1C6C66" />
+    <circle cx="84" cy="84" r="13" fill="#DA702C" />
+  </g>
+  <!-- Mid-tone warm border visible on both light and dark host UIs -->
+  <rect x="14.75" y="14.75" width="98.5" height="98.5" rx="21.25" ry="21.25" fill="none" stroke="#878580" stroke-width="1.5" />
+</svg>
