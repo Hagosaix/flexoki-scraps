@@ -1,0 +1,65 @@
+/* ==========================================================================
+   Typora 宽屏阅读与中英混排排版补丁 (base.user.css)
+   定位：正交叠加于任意 Typora 主题（如社区版 Flexoki）之上，不污染原主题色板
+   ========================================================================== */
+
+:root {
+  /* 正文与 UI 无衬线字体栈：IBM Plex Sans (西文) + HarmonyOS Sans SC (中文高密度效率流) */
+  --fx-font-sans: "IBM Plex Sans", "Inter", "HarmonyOS Sans SC", "Source Han Sans SC", "Source Han Sans CN", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  /* 代码等宽与注释混排栈：JetBrains Mono (代码) + 霞鹜文楷屏幕等宽/阅读版 (中文注释区分) */
+  --fx-font-mono: "JetBrains Mono", "LXGW WenKai Mono Screen", "LXGW WenKai Screen", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", monospace;
+  --monospace: var(--fx-font-mono);
+}
+
+body,
+#typora-sidebar {
+  font-family: var(--fx-font-sans);
+}
+
+/* 1. 正文编辑区与源码模式拓宽 */
+#write {
+  max-width: 1150px !important;
+  font-family: var(--fx-font-sans) !important;
+  font-size: 16.5px !important;
+  line-height: 1.75 !important; /* 宽行配合适度宽松的行高，防止长行扫视串行 */
+}
+
+#typora-source .CodeMirror-lines {
+  max-width: 1150px !important;
+}
+
+/* 2. 全层级标题（覆盖 h1-h6，保持无衬线半粗体清晰层级） */
+#write h1,
+#write h2,
+#write h3,
+#write h4,
+#write h5,
+#write h6 {
+  font-family: var(--fx-font-sans) !important;
+  font-weight: 600 !important;
+}
+
+/* 3. 行内代码、围栏代码块与源码模式 */
+#write code,
+#write tt,
+#write pre,
+#write .md-fences {
+  font-family: var(--fx-font-mono) !important;
+  font-size: 0.9em !important; /* 等宽字体视觉字面偏大，缩至 0.9em 与正文混排更协调 */
+}
+
+/* 防止 .md-fences > .CodeMirror 或导出 PDF/HTML 时的 pre > code 发生 0.9em × 0.9em 二次缩水 */
+#write .md-fences .CodeMirror,
+#write .md-fences code,
+#write pre code {
+  font-family: var(--fx-font-mono) !important;
+  font-size: 1em !important;
+}
+
+/* 源码模式编辑器独立字号与行高 */
+#typora-source .CodeMirror {
+  font-family: var(--fx-font-mono) !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}

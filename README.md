@@ -8,7 +8,7 @@
 
 个人自用与调校的 **[Flexoki](https://stephango.com/flexoki) 纸墨风护眼与低脑力疲劳主题存档库**。用于统一日常主力开发、写作与 AI 协同工具的纸墨色温，减少长时间盯屏带来的视觉酸胀与注意力损耗。
 
-**建库动机**：虽然 [Flexoki 官方源仓库](https://github.com/kepano/flexoki)与开源社区中已有不少成熟的软件主题移植（例如 Typora 等工具的社区版 Flexoki 体验已相当完善，本人日常直接使用，不再重复收录），但仍有不少高频使用的软件——尤其是各类新兴 AI 客户端与 Web 工作台——缺乏现成的 Flexoki 配色。本仓库专门用于归档这些**官方与社区尚未覆盖、由个人顺手调校的自用主题补丁**；如果你正在寻找其他主流编辑器或终端的适配，也推荐先去 Flexoki 官方源仓库翻阅。
+**建库动机**：虽然 [Flexoki 官方源仓库](https://github.com/kepano/flexoki)与开源社区中已有不少成熟的软件主题移植（例如 Typora 等工具的社区版 Flexoki 配色已相当完善，本人日常直接使用，仅在本库归档配套叠加载入的 `base.user.css` 宽屏与字体补丁），但仍有不少高频使用的软件——尤其是各类新兴 AI 客户端与 Web 工作台——缺乏现成的 Flexoki 配色。本仓库专门用于归档这些**官方与社区尚未覆盖、由个人顺手调校的自用主题与排版补丁**；如果你正在寻找其他主流编辑器或终端的适配，也推荐先去 Flexoki 官方源仓库翻阅。
 
 > [!NOTE]
 > **非官方声明与维护说明（Disclaimer）**
@@ -25,6 +25,8 @@
 | [`./antigravity-app-2.42`](./antigravity-app-2.42) | **Google Antigravity App** (`v2.42.0+` 适配) | `v1.0.0` · 含 `Flexoki` / `Flexoki Soft` / `Flexoki Amber` 明暗成对共 **6 套**主题 | 放入全局插件目录即可启用 → 详见 [子目录说明](./antigravity-app-2.42/README.md) |
 | [`./gemini-web`](./gemini-web) | **Google Gemini Web** (`gemini.google.com`) | `v0.1.0` · **含 Light / Dark 双版本**（默认 `Classic`，代码内可切 `Soft` / `Amber` 变种） | 需 [Stylus](https://github.com/openstyles/stylus)：[**安装 Light**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/gemini-web/gemini-web-light.user.css) · [**安装 Dark**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/gemini-web/gemini-web-dark.user.css) → [说明](./gemini-web/README.md) |
 | [`./google-ai-studio`](./google-ai-studio) | **Google AI Studio** (`aistudio.google.com`) | `v0.1.0` · **含 Light / Dark 双版本**（默认 `Classic`，代码内可切 `Soft` / `Amber` 变种） | 需 [Stylus](https://github.com/openstyles/stylus)：[**安装 Light**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/google-ai-studio/google-ai-studio-light.user.css) · [**安装 Dark**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/google-ai-studio/google-ai-studio-dark.user.css) → [说明](./google-ai-studio/README.md) |
+| [`./cjk-typography`](./cjk-typography) | **Gemini Web & AI Studio 字体补丁**（可选叠加） | `v0.1.0` · 独立中英混排字体层（`IBM Plex Sans` + `HarmonyOS Sans` / `JetBrains Mono` + `霞鹜文楷`），不改色板与宽度 | 需 [Stylus](https://github.com/openstyles/stylus)：[**一键安装**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/cjk-typography/cjk-web-typography.user.css)（与配色脚本同时勾选）→ [字体下载与说明](./cjk-typography/README.md) |
+| [`./typora`](./typora) | **Typora 宽屏与字体补丁**（可选叠加） | `base.user.css` · `1150px` 宽屏阅读 + 统一中英混排字体栈（配合任意社区版 Flexoki 主题叠加使用） | 放入 Typora `themes/` 目录自动生效 → [说明](./typora/README.md) |
 
 ---
 
@@ -81,7 +83,7 @@
 
 A personal archive of unofficial **[Flexoki](https://stephango.com/flexoki) eye-care and low-cognitive-fatigue themes** across daily development, writing, and AI collaboration tools—unifying screen workspaces under warm paper-and-ink tones.
 
-**Motivation**: While the [official Flexoki repository](https://github.com/kepano/flexoki) and community ecosystems already offer polished ports for many popular apps (for instance, existing community Flexoki themes for Typora work great out of the box and are therefore not duplicated here), plenty of daily tools—especially newer AI desktop clients and web workbenches—still lack Flexoki support. This repository archives personal ports built to fill those gaps. If you are looking for themes for mainstream editors or terminals, be sure to check the official upstream Flexoki repository first.
+**Motivation**: While the [official Flexoki repository](https://github.com/kepano/flexoki) and community ecosystems already offer polished ports for many popular apps (for instance, existing community Flexoki color themes for Typora work great out of the box, so only a companion `base.user.css` layout & typography overlay is archived here), plenty of daily tools—especially newer AI desktop clients and web workbenches—still lack Flexoki support. This repository archives personal ports and orthogonal typography overlays built to fill those gaps. If you are looking for themes for mainstream editors or terminals, be sure to check the official upstream Flexoki repository first.
 
 > [!NOTE]
 > **Disclaimer & Maintenance Model**
@@ -96,6 +98,8 @@ A personal archive of unofficial **[Flexoki](https://stephango.com/flexoki) eye-
 | [`./antigravity-app-2.42`](./antigravity-app-2.42) | **Google Antigravity App** (`v2.42.0+`) | `v1.0.0` · **6 themes** (`Flexoki`, `Flexoki Soft`, `Flexoki Amber` in Dark & Light pairs) | Copy to global plugins directory → See [README](./antigravity-app-2.42/README.md) |
 | [`./gemini-web`](./gemini-web) | **Google Gemini Web** (`gemini.google.com`) | `v0.1.0` · **Light & Dark UserCSS** (`Classic` default + `Soft` / `Amber` presets) | [Stylus](https://github.com/openstyles/stylus): [**Install Light**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/gemini-web/gemini-web-light.user.css) · [**Install Dark**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/gemini-web/gemini-web-dark.user.css) · [README](./gemini-web/README.md) |
 | [`./google-ai-studio`](./google-ai-studio) | **Google AI Studio** (`aistudio.google.com`) | `v0.1.0` · **Light & Dark UserCSS** (`Classic` default + `Soft` / `Amber` presets) | [Stylus](https://github.com/openstyles/stylus): [**Install Light**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/google-ai-studio/google-ai-studio-light.user.css) · [**Install Dark**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/google-ai-studio/google-ai-studio-dark.user.css) · [README](./google-ai-studio/README.md) |
+| [`./cjk-typography`](./cjk-typography) | **Gemini Web & AI Studio Typography** *(Optional Overlay)* | `v0.1.0` · Standalone CJK/Latin font stack (`IBM Plex Sans` + `HarmonyOS Sans` / `JetBrains Mono` + `LXGW WenKai`), zero color or width changes | [Stylus](https://github.com/openstyles/stylus): [**Install Patch**](https://raw.githubusercontent.com/Hagosaix/flexoki-scraps/main/cjk-typography/cjk-web-typography.user.css) (stack with color theme) · [Fonts & README](./cjk-typography/README.md) |
+| [`./typora`](./typora) | **Typora Wide Layout & Typography** *(Optional Overlay)* | `base.user.css` · `1150px` canvas + unified CJK/Latin font stack (stacks onto any community Flexoki theme) | Copy to Typora `themes/` folder · [README](./typora/README.md) |
 
 ### What is Flexoki & Why Does Screen Reading Cause Cognitive Fatigue?
 
